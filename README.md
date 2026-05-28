@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @silentsurfuer
+- 👋 Hi, I’m @silentsurfur
 - 👀 I’m interested in ... finance 
 - 🌱 I’m currently learning ... CA , side by side beginner on coding
 - 💞️ I’m looking to collaborate on ... nothing , just curious😅
