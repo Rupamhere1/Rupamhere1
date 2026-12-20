@@ -13,14 +13,38 @@
 
 ## About Me
 ```yaml
-Name: Rupam Saha
-Username: @rupamhere1
-Interests: Finance
-Learning: CA (Chartered Accountancy); side-by-side beginner in coding
-Collaboration: Nothing specific right now — just curious 😅
-Reach_me: Signal @rupamhere.01
+name: Rupam Saha
+username: @rupamhere1
+interests: Finance
+learning: CA (Chartered Accountancy); side-by-side beginner in coding
+collaboration: Nothing specific right now — just curious 😅
+reach_me: Signal @rupamhere.01
 ```
-<!---
-silentsurfuer/silentsurfuer is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+
+## Tech Stack
+* **Basics (Learning):** `C` `Python`
+* **Infra & Ops (Scoped / Hands-on):** `Docker` `ERPNext Deployment`
+
+## Featured Projects
+<table>
+  <tr>
+    <td width="50%">
+      <strong>ERPNext Docker Setup</strong><br/>
+      Scoped self-hosted deployment notes and container configuration experiments for ERPNext.<br/><br/>
+      <a href="https://github.com/rupamhere1"><img src="https://img.shields.io/badge/Scope-Limited%20%2F%20Learning-0f766e?style=flat-square" alt="Limited scope" /></a>
+    </td>
+    <td width="50%">
+      <strong>Finance &amp; Coding Scratchpad</strong><br/>
+      Small C and Python practice scripts built alongside Chartered Accountancy studies.<br/><br/>
+      <a href="https://github.com/rupamhere1"><img src="https://img.shields.io/badge/Status-In%20Progress-134e4a?style=flat-square" alt="In progress" /></a>
+    </td>
+  </tr>
+</table>
+
+## Contact
+* **Signal:** `@rupamhere.01`
+* **Collaboration:** Not actively looking for team projects — mostly exploring and learning.
+
+<div align="center">
+  <img src="./assets/footer-wave.svg" alt="Light teal footer wave" width="100%" />
+</div>
