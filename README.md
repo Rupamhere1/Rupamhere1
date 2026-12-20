@@ -13,7 +13,7 @@
 
 ## About Me
 ```yaml
-name: Rupam Saha
+Name: Rupam Saha
 Username: @rupamhere1
 Interests: Finance
 Learning: CA (Chartered Accountancy); side-by-side beginner in coding
