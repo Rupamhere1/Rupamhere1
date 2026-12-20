@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220">
+  <defs>
+    <linearGradient id="tealBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#042f2e" />
+      <stop offset="50%" stop-color="#0f766e" />
+      <stop offset="100%" stop-color="#042f2e" />
+    </linearGradient>
+    <linearGradient id="tealGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5eead4" stop-opacity="0" />
+      <stop offset="50%" stop-color="#99f6e4" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#5eead4" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="220" rx="14" fill="url(#tealBg)" />
+  <rect x="1" y="1" width="1198" height="218" rx="13" fill="none" stroke="#2dd4bf" stroke-opacity="0.35" />
+  <text x="600" y="102" text-anchor="middle" fill="#ccfbf1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="44" font-weight="700" letter-spacing="4">
+    RUPAM SAHA / @RUPAMHERE1
+  </text>
+  <text x="600" y="148" text-anchor="middle" fill="#5eead4" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="20" letter-spacing="1.5">
+    CA &amp; FINANCE  •  C &amp; PYTHON BASICS  •  DOCKER &amp; ERPNEXT
+  </text>
+  <rect x="240" y="176" width="720" height="2" fill="url(#tealGlow)" />
+</svg>
