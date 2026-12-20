@@ -43,6 +43,7 @@ reach_me: Signal @rupamhere.01
 
 ## Contact
 * **Signal:** `@rupamhere.01`
+* **Reddit:** `u/Rupamhere1`
 * **Collaboration:** Not actively looking for team projects — mostly exploring and learning.
 
 <div align="center">
